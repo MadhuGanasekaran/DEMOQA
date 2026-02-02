@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [DemoQA Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Practice Form Tests(failed)">
+    <classes>
+      <class name="tests.PracticeFormTest">
+        <methods>
+          <include name="dataDrivenGenderTest" invocation-numbers="1"/>
+          <include name="negativeMissingMobile"/>
+          <include name="tearDown"/>
+          <include name="positiveFormSubmission"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.PracticeFormTest -->
+    </classes>
+  </test> <!-- Practice Form Tests(failed) -->
+</suite> <!-- Failed suite [DemoQA Suite] -->
